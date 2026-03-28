@@ -2,8 +2,8 @@ function Experience() {
   return (
     <main className="page">
       <section>
-        <h1>Experience</h1>
-        <p className="lead">Let us discuss your next project.</p>
+        <h1>Sorry, page is under construction</h1>
+        <p className="lead"></p>
       </section>
     </main>
   );
